@@ -1,4 +1,4 @@
-Zum Testen für Programmierer werden Testdaten bereitgestellt. Es handelt sich um anonymisierte Daten, die jeweils dem Testzeitraum zugeordnent werden.
+Zum Testen für Programmierer werden Testdaten bereitgestellt. Es handelt sich um anonymisierte Daten, die jeweils dem Testzeitraum zugeordnet werden.
 
 Sie sind unter  
 **Lehrer**: [vapp.niemoeller.schule/test.html?**l**](http://vapp.niemoeller.schule/test.html?l)  
